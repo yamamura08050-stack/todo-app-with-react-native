@@ -43,7 +43,7 @@ export default function App() {
   return (
     <View style={styles.container}>
       <Text style={styles.title}>Todoアプリ</Text>
-      <TaskInput taskText={taskText} setTaskText={setTaskText}handleSaveText={handleSaveTask} isEditing={isEditing}/>
+      <TaskInput taskText={taskText} setTaskText={setTaskText}handleSaveTask={handleSaveTask} isEditing={isEditing}/>
       <FlatList data={tasks} renderItem={renderTask}></FlatList>
 
     </View>
